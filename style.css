@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    margin: 20px 50px;
+}
+
+header nav a{
+    font-size: 30px;
+    text-decoration: none;
+    color: blue;
+
+}
+
+
+header nav{
+    display: flex;
+    justify-content: space-between;
+}
